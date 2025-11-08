@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ámate Bonito 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fffafc;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #f9a8d4, #fbcfe8);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      border-bottom-left-radius: 50% 10%;
+      border-bottom-right-radius: 50% 10%;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: .5rem;
+      font-style: italic;
+    }
+
+    nav {
+      background-color: #fff0f6;
+      text-align: center;
+      padding: 1rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    nav a {
+      color: #d63384;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #a61e4d;
+    }
+
+    section {
+      padding: 2rem 1.5rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #d63384;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .intro {
+      text-align: center;
+      font-size: 1.1rem;
+      background-color: #fff0f6;
+      border-radius: 15px;
+      padding: 2rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 15px;
+      width: 260px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      color: #d63384;
+      text-align: center;
+      margin: 1rem 0 0.5rem 0;
+    }
+
+    .card p {
+      text-align: center;
+      padding: 0 1rem 1rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #f9a8d4;
+      color: white;
+      padding: 1rem;
+      border-top-left-radius: 50% 10%;
+      border-top-right-radius: 50% 10%;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+
+    .boton {
+      display: inline-block;
+      background-color: #d63384;
+      color: white;
+      padding: 0.7rem 1.5rem;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: 0.3s;
+      font-weight: 600;
+    }
+
+    .boton:hover {
+      background-color: #a61e4d;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .card-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌙🌸 Ámate Bonito 💖</h1>
+    <p>Tu espacio para amarte, cuidarte y brillar sin filtros ✨</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#amor-propio">Amor Propio</a>
+    <a href="#bienestar">Bienestar</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio">
+    <div class="intro">
+      <h2>Inducción</h2>
+      <p>
+        En <strong>"Ámate Bonito"</strong> encontrarás contenido dedicado al amor propio, la belleza y la salud desde una perspectiva integral.  
+        Este es tu lugar para aprender a quererte más, cuidarte mejor y brillar sin filtros.  
+        No se trata de ser perfecta, sino de sentirte bien contigo misma.  
+        Porque cuando te eliges, todo florece 🌷✨
+      </p>
+      <a href="#amor-propio" class="boton">Comienza tu viaje 💕</a>
+    </div>
+  </section>
+
+  <section id="amor-propio">
+    <h2>Amor Propio</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=800&q=80" alt="Autoestima">
+        <h3>Autoestima</h3>
+        <p>Aprende a reconocer tu valor y celebrar tus logros. La autoestima se cultiva con pequeños actos de amor diario.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=800&q=80" alt="Autocuidado">
+        <h3>Autocuidado</h3>
+        <p>Cuida tu cuerpo, mente y alma. Descubre rituales que te ayudarán a mantener tu energía y bienestar.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Motivación">
+        <h3>Motivación</h3>
+        <p>Encuentra inspiración diaria para mantenerte positiva, fuerte y conectada contigo misma.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="bienestar">
+    <h2>Bienestar Integral</h2>
+    <p style="text-align:center;">
+      El bienestar no solo se trata del cuerpo, sino también de la mente y el alma.  
+      Aquí compartiremos hábitos saludables, técnicas de relajación y consejos para vivir en armonía.
+    </p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p style="text-align:center;">
+      ¿Quieres compartir tu historia o colaborar con nosotros? 💌  
+      Escríbenos a <a href="mailto:amatebonito@gmail.com">amatebonito@gmail.com</a>  
+      o síguenos en nuestras redes sociales para más inspiración.
+    </p>
+  </section>
+
+  <footer>
+    <p>🌸 Ámate Bonito © 2025 | Creado con amor para inspirar amor propio 💖</p>
+  </footer>
+
+</body>
+</html>
